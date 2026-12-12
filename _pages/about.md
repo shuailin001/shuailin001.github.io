@@ -3,9 +3,9 @@ layout: single
 permalink: /
 title: "About Me"
 seo_title: "Shuailin Tao | AI Data Scientist"
-description: "Shuailin Tao is an AI Data Scientist at Point72 in Singapore and holds a Ph.D. from NTU. His interests include data quality, machine learning, and model evaluation."
+description: "Shuailin Tao is an AI Data Scientist at Point72 in Singapore and holds a Ph.D. from NTU. His interests include data quality, applied AI, and model evaluation."
 excerpt: >-
-  I’m an AI Data Scientist at Point72 in Singapore. I hold a Ph.D. from Nanyang Technological University (NTU). My interests include data quality, machine learning, and model evaluation.
+  I’m an AI Data Scientist at Point72 in Singapore. I hold a Ph.D. from Nanyang Technological University (NTU). My interests include data quality, applied AI, and model evaluation.
 author_profile: true
 redirect_from:
   - /about/
@@ -14,7 +14,7 @@ redirect_from:
 
 <p>I’m an AI Data Scientist at Point72 in Singapore. I hold a Ph.D. from Nanyang Technological University (NTU).</p>
 
-<p>I’m interested in how to assess data quality and evaluate AI systems. At Huawei, I studied what click patterns reveal about search intent and how to evaluate the relevance of search results. My doctoral research at NTU explored how much we can compress sensor data while preserving the patterns that matter.</p>
+<p>My interests include data quality, applied AI, and model evaluation.</p>
 
 <section class="content-section" aria-labelledby="experience-heading">
   <h2 id="experience-heading">Experience</h2>
@@ -29,46 +29,20 @@ redirect_from:
     <h3 class="timeline-entry__title">Huawei Singapore Research Center</h3>
     <p class="entry-context">Singapore</p>
     <p class="entry-role"><strong>Algorithm Engineer</strong> | Jun 2025 – Oct 2026</p>
-    <ul>
-      <li>Analyzed search logs to identify which words influenced app choices and where sparse data limited those estimates.</li>
-      <li>Developed retrieval methods using pretrained embeddings, app metadata, and query intent.</li>
-      <li>Compared retrieval methods using relevance labels and ranking metrics, then worked with engineers to test changes in production.</li>
-    </ul>
+    <p>Worked on applied AI and machine learning for consumer applications.</p>
   </article>
 
   <article class="timeline-entry">
     <h3 class="timeline-entry__title">Nanyang Technological University</h3>
     <p class="entry-context">Singapore</p>
-    <p class="entry-role"><strong>Ph.D. Research Student</strong> | Aug 2021 – May 2025</p>
-    <p>I studied how to compress physiological and motion signals while preserving their structure. I also studied multimodal classification with limited or imbalanced data.</p>
+    <p class="entry-role"><strong>Doctoral Researcher</strong> | Aug 2021 – May 2025</p>
+    <p>Conducted doctoral research on AI for signal processing.</p>
   </article>
 
   <article class="timeline-entry">
     <h3 class="timeline-entry__title">Singapore Institute of Manufacturing Technology (SIMTech), A*STAR</h3>
     <p class="entry-context">Singapore</p>
     <p class="entry-role"><strong>Research Intern, Industrial Robotics Team</strong> | Jul 2019 – Dec 2019</p>
-  </article>
-</section>
-
-<section class="content-section" aria-labelledby="selected-work-heading">
-  <h2 id="selected-work-heading">Selected Work</h2>
-
-  <article class="content-card">
-    <h3 class="content-card__title">Inferring Search Intent from Click Data</h3>
-    <p>I compared the apps people clicked after small changes to a query to estimate which words mattered most and when the data was too sparse to tell.</p>
-    <a class="btn" href="/projects/#behavioral-query-understanding">View project</a>
-  </article>
-
-  <article class="content-card">
-    <h3 class="content-card__title">Evaluating Embedding Quality</h3>
-    <p>I used graded relevance labels to test whether embedding models could distinguish relevant apps and rank them near the top of search results.</p>
-    <a class="btn" href="/projects/#embedding-evaluation">View project</a>
-  </article>
-
-  <article class="content-card">
-    <h3 class="content-card__title">Semantic Retrieval for App Search</h3>
-    <p>I developed a retrieval method that matched queries to apps by meaning and tested it in production through A/B experiments.</p>
-    <a class="btn" href="/projects/#semantic-retrieval">View project</a>
   </article>
 </section>
 
@@ -79,7 +53,6 @@ redirect_from:
     <h3 class="education-entry__title">Nanyang Technological University, Singapore</h3>
     <p><strong>Ph.D., Interdisciplinary Graduate Programme (AI-X)</strong></p>
     <p>Aug 2021 – Dec 2025</p>
-    <p>Research focus: representation learning, neural compression, and multimodal learning.</p>
   </article>
 
   <article class="education-entry">
