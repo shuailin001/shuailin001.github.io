@@ -4,45 +4,43 @@ permalink: /projects/
 title: "Selected Projects"
 seo_title: "Projects | Shuailin Tao"
 description: "Projects in semantic search, embedding evaluation, behavioral data analysis, and representation learning by Shuailin Tao."
-excerpt: "Selected work in semantic retrieval, model evaluation, behavioral data analysis, and representation learning."
+excerpt: "These projects explore how to infer intent from user behavior, evaluate search models, and preserve information in time-series data."
 author_profile: true
 ---
 
-<p>Selected work in semantic retrieval, model evaluation, behavioral data analysis, and representation learning.</p>
+<p>These projects explore how to infer intent from user behavior, evaluate search models, and preserve information in time-series data.</p>
 
-<article id="semantic-retrieval" class="project-entry">
-  <h2 class="project-entry__title">Semantic Retrieval for App Search</h2>
-  <p class="entry-context">Huawei AppGallery | Production retrieval and online evaluation</p>
-  <p>App search needs to handle short and ambiguous queries, including abbreviations and category requests that can be difficult to resolve through lexical matching alone.</p>
-  <p>I developed semantic retrieval methods using pretrained embedding models to represent application metadata and search queries. I worked on query representation design, offline retrieval checks, and integration with existing search workflows, in collaboration with engineering colleagues.</p>
-  <p>Evaluation combined offline relevance analysis with online A/B experiments. The work was integrated into production search, and experiments showed positive results in the evaluated market.</p>
-  <p class="method-tags">Semantic search · Embeddings · Query understanding · Online evaluation</p>
+<article id="behavioral-query-understanding" class="project-entry">
+  <h2 class="project-entry__title">Inferring Search Intent from Click Data</h2>
+  <p class="entry-context">Huawei AppGallery | Data analysis and method development</p>
+  <p>When people search for an app, do they have one particular app in mind? I studied how clicks were distributed across apps for each query. Some queries led most people to the same app, while others spread clicks across many alternatives.</p>
+  <p>To estimate how much a word mattered, I compared queries that differed by one deleted or replaced word. I used Jensen–Shannon distance to measure how much the distribution of clicks changed.</p>
+  <p>A large difference can arise by chance when there are few clicks. I required a minimum number of observations and compared estimates across data segments to check their stability.</p>
+  <p class="method-tags">Behavioral data · Query representations · Distribution analysis · Signal reliability</p>
 </article>
 
 <article id="embedding-evaluation" class="project-entry">
   <h2 class="project-entry__title">Evaluating Embedding Quality</h2>
   <p class="entry-context">Huawei AppGallery | Offline evaluation</p>
-  <p>Useful embedding systems need evidence that similarity scores reflect the relationships an application cares about. I built an evaluation workflow using candidate pairs and LLM-assisted relevance judgments on a three-level scale.</p>
-  <p>Using these judgments as evaluation labels, I assessed both pairwise discrimination and ranked retrieval quality with AUC, Precision@10, NDCG@10, and MRR. The workflow supported comparisons between representation choices and investigation of failure cases.</p>
-  <p>The emphasis was on understanding where a representation worked, where it failed, and how those findings could guide retrieval decisions.</p>
+  <p>An embedding model can separate relevant apps from unrelated ones and still rank the best result too low. I built an evaluation workflow to measure both aspects of search quality.</p>
+  <p>I used a large language model to help label query–app pairs on a three-level relevance scale. I measured discrimination with AUC, then used Precision@10, NDCG@10, and MRR to examine the order and relevance of retrieved apps.</p>
+  <p>I compared different ways of representing queries and reviewed individual failures to understand where the rankings differed.</p>
   <p class="method-tags">Relevance evaluation · LLM-assisted labeling · Ranking metrics · Error analysis</p>
 </article>
 
-<article id="behavioral-query-understanding" class="project-entry">
-  <h2 class="project-entry__title">Behavior-Based Query Understanding</h2>
-  <p class="entry-context">Huawei AppGallery | Data analysis and method development</p>
-  <p>Search queries can express a clear app preference, a broader intent, or ambiguity. I analyzed aggregated query–app click data to study the concentration of user choices and develop representations informed by historical behavior.</p>
-  <p>I also developed a method for estimating token importance by comparing interaction distributions across related query variants, including variants that differed by token deletion or replacement. Distributional differences were measured using Jensen–Shannon distance, with minimum-support thresholds and comparisons across data segments used to assess the reliability of estimates.</p>
-  <p>This work focused on extracting useful signals from observational data, with attention to coverage, ambiguity, and the limitations of sparse observations.</p>
-  <p class="method-tags">Behavioral data · Query representations · Distribution analysis · Signal reliability</p>
+<article id="semantic-retrieval" class="project-entry">
+  <h2 class="project-entry__title">Semantic Retrieval for App Search</h2>
+  <p class="entry-context">Huawei AppGallery | Production retrieval and online evaluation</p>
+  <p>People often describe what they want an app to do without naming it. I used pretrained embeddings to match short queries to app names, categories, and descriptions, even when they shared few words.</p>
+  <p>I compared embeddings of the original queries with embeddings that included an explicit description of the inferred intent. After evaluating retrieval quality offline, I worked with engineers to integrate semantic retrieval into AppGallery and test it in live A/B experiments.</p>
+  <p class="method-tags">Semantic search · Embeddings · Query understanding · Online evaluation</p>
 </article>
 
 <article id="representation-learning" class="project-entry">
   <h2 class="project-entry__title">Representation Learning for Time-Series Data</h2>
   <p class="entry-context">Nanyang Technological University | Doctoral research</p>
-  <p>My doctoral work studied neural methods for learning from time-series and multimodal sensor data. I developed compression and reconstruction models using autoencoders and attention mechanisms, and contributed to work on multimodal fusion and learning with limited or imbalanced datasets.</p>
-  <p>The central questions were how to retain useful information in compact representations, combine complementary inputs, and evaluate model quality under practical constraints. The applications included physiological signals and human activity data.</p>
-  <p>This work provided a foundation in experimental design, representation learning, and the trade-offs between model complexity and information preservation.</p>
+  <p>How much can a physiological recording be compressed while preserving the shape of the signal? At NTU, I trained autoencoders with attention mechanisms and evaluated the trade-off between compression and reconstruction quality on respiratory and motion data.</p>
+  <p>I also studied how models combine different sensor signals for tasks such as sleep staging and activity recognition, including settings with limited labels or uneven class frequencies.</p>
   <p class="method-tags">Representation learning · Autoencoders · Attention · Multimodal learning</p>
   <p><a href="/publications/">Related publications</a></p>
 </article>
