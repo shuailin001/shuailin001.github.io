@@ -14,7 +14,7 @@ redirect_from:
 
 <p>I’m an AI Data Scientist at Point72 in Singapore. I hold a Ph.D. from Nanyang Technological University (NTU).</p>
 
-<p>I’m interested in how we turn messy data into reliable evidence. What can clicks tell us about search intent? How much information can we discard from a sensor recording before we lose the patterns that matter? These questions have shaped my work in applied AI, from search at Huawei to time-series modeling at NTU.</p>
+<p>I’m interested in how to assess data quality and evaluate AI systems. At Huawei, I studied what click patterns reveal about search intent and how to evaluate the relevance of search results. My doctoral research at NTU explored how much we can compress sensor data while preserving the patterns that matter.</p>
 
 <section class="content-section" aria-labelledby="experience-heading">
   <h2 id="experience-heading">Experience</h2>
@@ -40,7 +40,7 @@ redirect_from:
     <h3 class="timeline-entry__title">Nanyang Technological University</h3>
     <p class="entry-context">Singapore</p>
     <p class="entry-role"><strong>Ph.D. Research Student</strong> | Aug 2021 – May 2025</p>
-    <p>I studied how to compress physiological and motion signals while preserving their structure. I also worked on combining sensor data for classification when labeled examples were scarce or unevenly distributed. Developed autoencoder and attention-based methods for compression and reconstruction, and contributed to work on multimodal learning and classification with limited or imbalanced data.</p>
+    <p>I studied how to compress physiological and motion signals while preserving their structure. I also studied multimodal classification with limited or imbalanced data.</p>
   </article>
 
   <article class="timeline-entry">
